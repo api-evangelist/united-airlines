@@ -84,24 +84,29 @@ Everything profiled for United Airlines is published on APIs.io rather than in t
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/united-airlines/](https://apis.io/graphqls/united-airlines/united-airlines-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [United Airlines Agentic Access](https://apis.io/agentic-access/united-airlines/united-airlines-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
+- [AncillaryRequest](https://apis.io/schemas/united-airlines/united-airlines-ancillary-request/)
 - [United Airlines Booking](https://apis.io/schemas/united-airlines/united-airlines-booking/)
+- [BookingRequest](https://apis.io/schemas/united-airlines/united-airlines-booking-request/)
+- [BookingResponse](https://apis.io/schemas/united-airlines/united-airlines-booking-response/)
+- [CancellationResponse](https://apis.io/schemas/united-airlines/united-airlines-cancellation-response/)
+- [ExchangeRequest](https://apis.io/schemas/united-airlines/united-airlines-exchange-request/)
+- [FlightOffer](https://apis.io/schemas/united-airlines/united-airlines-flight-offer/)
+- [FlightOffersResponse](https://apis.io/schemas/united-airlines/united-airlines-flight-offers-response/)
+- [FlightSchedule](https://apis.io/schemas/united-airlines/united-airlines-flight-schedule/)
+- [FlightSearchRequest](https://apis.io/schemas/united-airlines/united-airlines-flight-search-request/)
 - [United Airlines Flight Status](https://apis.io/schemas/united-airlines/united-airlines-flight-status/)
+- [RefundRequest](https://apis.io/schemas/united-airlines/united-airlines-refund-request/)
+- [RefundResponse](https://apis.io/schemas/united-airlines/united-airlines-refund-response/)
 
 #### JSON Structure (1)
 
@@ -184,18 +189,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 56.9 |
+| Contract quality | 63.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.5** — agent-aware
+**Agent readiness 28.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -218,8 +223,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/united-airlines/](https://apis.io/providers/united-airlines/).
 
